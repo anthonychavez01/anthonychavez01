@@ -57,8 +57,16 @@
     <td><img src="https://skillicons.dev/icons?i=sklearn,pytorch,tensorflow,opencv&theme=dark" alt="scikit-learn, PyTorch, TensorFlow, OpenCV"/></td>
   </tr>
   <tr>
-    <td align="right"><b>Databases & tools</b></td>
-    <td><img src="https://skillicons.dev/icons?i=sqlite,mysql,postgres,docker,git,github&theme=dark" alt="SQLite, MySQL, PostgreSQL, Docker, Git, GitHub"/></td>
+    <td align="right"><b>Databases</b></td>
+    <td>
+      <img src="https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white" alt="SQLite"/>
+      <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL"/>
+      <img src="https://img.shields.io/badge/Neo4j-4581C3?style=for-the-badge&logo=neo4j&logoColor=white" alt="Neo4j"/>
+    </td>
+  </tr>
+  <tr>
+    <td align="right"><b>Tools</b></td>
+    <td><img src="https://skillicons.dev/icons?i=docker,git,github&theme=dark" alt="Docker, Git, GitHub"/></td>
   </tr>
 </table>
 
