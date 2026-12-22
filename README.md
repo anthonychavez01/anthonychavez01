@@ -78,9 +78,8 @@
 </p>
 
 <p align="center">
-  <img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=anthonychavez01&theme=tokyonight" alt="Top languages by repo"/>
-  <img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=anthonychavez01&theme=tokyonight" alt="Top languages by commit"/>
-  <img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=anthonychavez01&theme=tokyonight&utcOffset=5.5" alt="When I commit (IST)"/>
+  <img height="200" src="https://github-readme-stats.vercel.app/api/top-langs/?username=anthonychavez01&theme=tokyonight&hide_border=true&border_radius=10&layout=donut&langs_count=6&title_color=7aa2f7" alt="Most used languages"/>
+  <img height="200" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=anthonychavez01&theme=tokyonight&utcOffset=5.5" alt="When I commit (IST)"/>
 </p>
 
 <p align="center">
