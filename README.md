@@ -1,11 +1,11 @@
 <!-- Header. capsule-render puts text into the SVG unescaped: no & in text/desc, or the image breaks. -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b27,50:24283b,100:7aa2f7&height=190&section=header&text=Hi%2C%20I%27m%20Anthony%20%F0%9F%91%8B&fontColor=c0caf5&fontSize=46&fontAlignY=36&desc=Data%20Engineer%20%C2%B7%20Logistics%20Analytics%20%C2%B7%20AI%2FML&descSize=17&descAlignY=58&descAlign=50" alt="Hi, I'm Anthony" width="100%"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b27,50:24283b,100:7aa2f7&height=190&section=header&text=Hi%2C%20I%27m%20Chavez&fontColor=c0caf5&fontSize=46&fontAlignY=36&desc=Data%20Engineer%20%C2%B7%20Logistics%20Analytics%20%C2%B7%20AI%2FML&descSize=17&descAlignY=58&descAlign=50" alt="Hi, I'm Chavez" width="100%"/>
 </p>
 
 <p align="center">
   <a href="https://github.com/anthonychavez01">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3200&pause=900&color=7AA2F7&center=true&vCenter=true&width=640&lines=I+turn+freight+data+into+dashboards+people+use;Python+%C2%B7+pandas+%C2%B7+Flask+%C2%B7+SQL;Contributor+to+vis-network+(3.7k%E2%98%85);Exploring+machine+learning+%26+computer+vision" alt="Typing intro"/>
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3200&pause=900&color=7AA2F7&center=true&vCenter=true&width=640&lines=I+turn+freight+data+into+dashboards+people+use;Python+%C2%B7+pandas+%C2%B7+Flask+%C2%B7+SQL;Contributor+to+vis-network+(3.7k+stars);Exploring+machine+learning+%26+computer+vision" alt="Typing intro"/>
   </a>
 </p>
 
@@ -17,16 +17,16 @@
 
 ---
 
-## 💫 About me
+## About me
 
-- 🚚 **Data engineer & analyst** at a logistics company: I turn shipment data into dashboards that people actually use.
-- 📊 **Recently built** an internal carrier-performance dashboard: a **Flask + pandas + SQLite** backend, **Chart.js** charts, an interactive **port-network graph** and JWT login.
-- 🌱 **Open source:** added the `labelPosition` edge option to **vis-network** ([#2620](https://github.com/visjs/vis-network/pull/2620)), released in v10.3.0.
-- 🧠 **Exploring** machine learning and computer vision with scikit-learn, PyTorch, TensorFlow and OpenCV.
-- 🎓 Computer science engineering, majoring in **AI & ML**.
-- 💬 **Ask me about** pandas pipelines, Flask APIs and network graphs.
+- **Data engineer & analyst** at a logistics company: I turn shipment data into dashboards that people actually use.
+- **Recently built** an internal carrier-performance dashboard: a **Flask + pandas + SQLite** backend, **Chart.js** charts, an interactive **port-network graph** and JWT login.
+- **Open source:** added the `labelPosition` edge option to **vis-network** ([#2620](https://github.com/visjs/vis-network/pull/2620)), released in v10.3.0.
+- **Exploring** machine learning and computer vision with scikit-learn, PyTorch, TensorFlow and OpenCV.
+- Computer science engineering, majoring in **AI & ML**.
+- **Ask me about** pandas pipelines, Flask APIs and network graphs.
 
-## 🌟 Open source
+## Open source
 
 <p align="center">
   <a href="https://github.com/visjs/vis-network/pull/2620">
@@ -35,7 +35,7 @@
 </p>
 <p align="center"><sub>My PR added a <code>labelPosition</code> option so edge labels no longer pile up in the middle of busy graphs.</sub></p>
 
-## 🛠️ Tech stack
+## Tech stack
 
 <table align="center">
   <tr>
@@ -62,7 +62,7 @@
   </tr>
 </table>
 
-## 📈 GitHub analytics
+## GitHub analytics
 
 <p align="center">
   <img height="170" src="https://github-readme-stats.vercel.app/api?username=anthonychavez01&theme=tokyonight&hide_border=true&border_radius=10&show_icons=true&hide_rank=true&hide=stars,issues&show=prs_merged" alt="GitHub stats"/>
@@ -79,7 +79,7 @@
   <img width="90%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=anthonychavez01&theme=tokyonight" alt="Contribution history"/>
 </p>
 
-## 🐍 Contribution snake
+## Contribution snake
 
 <p align="center">
   <picture>
